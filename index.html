@@ -1,1 +1,580 @@
 
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Emilio Birkin, a 15-year-old aspiring software engineer from Jakarta — projects, leadership, national junior tennis rankings, classical piano, and four languages."
+    />
+    <title>Emilio Birkin — Aspiring Software Engineer &amp; Builder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="mono">emilio.dev</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#projects">Projects</a>
+          <a href="#stats">Stats</a>
+          <a href="#timeline">Achievements</a>
+          <a href="#piano">Piano</a>
+          <a href="#now">Now</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="icon-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch color theme"
+            title="Switch theme"
+          >
+            <span class="theme-icon" aria-hidden="true">◐</span>
+          </button>
+          <button
+            class="icon-btn mobile-menu-btn"
+            id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span aria-hidden="true">≡</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#projects">Projects</a>
+        <a href="#stats">Stats</a>
+        <a href="#timeline">Achievements</a>
+        <a href="#piano">Piano</a>
+        <a href="#now">Now</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow mono">Jakarta, Indonesia · High School (15)</p>
+            <h1>
+              Building toward <span class="accent">software engineering</span>—one shipped project at a time.
+            </h1>
+            <p class="lead">
+              I'm a 15-year-old student focused on Python, web development, and hackathons—backed by
+              national junior tennis discipline, classical piano, student leadership, and four languages.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/limitied"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub ↗
+              </a>
+              <button class="btn btn-ghost" id="copy-email-hero" type="button" data-email="emilioriley0@gmail.com">
+                Copy Email
+              </button>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Quick snapshot">
+            <div class="hero-card-header mono">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>PROFILE SNAPSHOT</span>
+            </div>
+            <dl class="snapshot-list">
+              <div>
+                <dt>Focus</dt>
+                <dd>SWE · Math · Hackathons</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>Python · VS Code · Git · Web</dd>
+              </div>
+              <div>
+                <dt>Languages</dt>
+                <dd>ID · EN · DE (C2) · FR (B1)</dd>
+              </div>
+              <div>
+                <dt>Peak Tennis</dt>
+                <dd>National #89 (Boys U12)</dd>
+              </div>
+              <div>
+                <dt>Piano</dt>
+                <dd>~RCM 8 · Moonlight 3rd mvt</dd>
+              </div>
+              <div>
+                <dt>LinkedIn</dt>
+                <dd>Launching at 16</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow mono">01 / PROJECTS &amp; BUILDS</p>
+            <h2>Work in motion</h2>
+            <p class="section-sub">
+              Every project here is real, verifiable, and updated as I ship. No fake filler.
+            </p>
+          </div>
+
+          <div class="cards-grid">
+            <article class="card project-card">
+              <div class="card-top">
+                <span class="badge badge-live">Live Build</span>
+                <span class="mono muted">2026</span>
+              </div>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                Zero-dependency responsive portfolio built to learn HTML, CSS, and JavaScript
+                fundamentals, track my tennis progression, and publish projects cleanly before LinkedIn.
+              </p>
+              <ul class="tag-list mono">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>GitHub Pages</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com/limitied/limitied.github.io" target="_blank" rel="noopener noreferrer">
+                  Source Code ↗
+                </a>
+                <a href="#top">Live Preview</a>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <div class="card-top">
+                <span class="badge badge-progress">In Progress</span>
+                <span class="mono muted">2026–2027</span>
+              </div>
+              <h3>Koru Project — Student Belonging</h3>
+              <p>
+                School initiative tackling loneliness and social exclusion by connecting students with
+                peers and support. Planned upgrade: a simple check-in and pairing web tool.
+              </p>
+              <ul class="tag-list mono">
+                <li>Leadership</li>
+                <li>Community</li>
+                <li>Planned Web App</li>
+              </ul>
+              <div class="card-links">
+                <span class="muted small">Metrics updating after launch</span>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <div class="card-top">
+                <span class="badge badge-next">Next Up</span>
+                <span class="mono muted">Q1 2027</span>
+              </div>
+              <h3>Hackathon #1 &amp; Client Case Studies</h3>
+              <p>
+                Entering my first beginner-friendly hackathon in early 2027 and preparing real-world
+                SEO &amp; web optimization case studies. Published here only after delivery and client permission.
+              </p>
+              <ul class="tag-list mono">
+                <li>Python</li>
+                <li>Web / SEO</li>
+                <li>Hackathons</li>
+              </ul>
+              <div class="card-links">
+                <span class="muted small">Slot reserved for shipped work</span>
+              </div>
+            </article>
+
+            <!--
+              CLIENT CASE STUDY TEMPLATE (uncomment ONLY after agreement, delivery, real metrics & permission):
+              <article class="card project-card">
+                <div class="card-top">
+                  <span class="badge badge-live">Client Work</span>
+                  <span class="mono muted">2027</span>
+                </div>
+                <h3>Hydrocleam — SEO &amp; Web Optimization</h3>
+                <p>Describe exact work done, Lighthouse/Core Web Vitals jump, and measurable traffic results.</p>
+                <ul class="tag-list mono">
+                  <li>Technical SEO</li>
+                  <li>Performance</li>
+                  <li>Analytics</li>
+                </ul>
+                <div class="card-links">
+                  <a href="https://example.com" target="_blank" rel="noopener noreferrer">Case Study ↗</a>
+                </div>
+              </article>
+            -->
+          </div>
+        </div>
+      </section>
+
+      <!-- STATS: LANGUAGES + TENNIS -->
+      <section class="section section-alt" id="stats">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow mono">02 / VERIFIED STATS</p>
+            <h2>Edge beyond the keyboard</h2>
+          </div>
+
+          <div class="two-col">
+            <!-- Languages -->
+            <div class="panel">
+              <div class="panel-head">
+                <h3>Languages</h3>
+                <span class="mono muted">4 global languages</span>
+              </div>
+              <ul class="lang-list">
+                <li>
+                  <div class="lang-meta">
+                    <strong>Indonesian</strong>
+                    <span class="mono muted">Fluent / Native</span>
+                  </div>
+                  <div class="meter" aria-label="Indonesian fluency: native">
+                    <span style="width: 100%"></span>
+                  </div>
+                </li>
+                <li>
+                  <div class="lang-meta">
+                    <strong>English</strong>
+                    <span class="mono muted">Fluent</span>
+                  </div>
+                  <div class="meter" aria-label="English fluency: fluent">
+                    <span style="width: 96%"></span>
+                  </div>
+                </li>
+                <li>
+                  <div class="lang-meta">
+                    <strong>German</strong>
+                    <span class="mono muted">C2 Mastery</span>
+                  </div>
+                  <div class="meter" aria-label="German fluency: C2">
+                    <span style="width: 95%"></span>
+                  </div>
+                </li>
+                <li>
+                  <div class="lang-meta">
+                    <strong>French</strong>
+                    <span class="mono muted">B1 Intermediate</span>
+                  </div>
+                  <div class="meter" aria-label="French fluency: B1">
+                    <span style="width: 60%"></span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Athletics / Tennis Highlights -->
+            <div class="panel">
+              <div class="panel-head">
+                <h3>Athletics — Competitive Tennis</h3>
+                <span class="mono muted">DKI Jakarta</span>
+              </div>
+
+              <div class="stat-tiles">
+                <div class="stat-tile stat-tile-peak">
+                  <span class="stat-value mono accent">#89</span>
+                  <span class="stat-label">Peak National (Boys U12)</span>
+                </div>
+                <div class="stat-tile">
+                  <span class="stat-value mono">DKI Jakarta</span>
+                  <span class="stat-label">Regional Representative</span>
+                </div>
+                <div class="stat-tile">
+                  <span class="stat-value mono">U12 → U14</span>
+                  <span class="stat-label">Ranked 2023 – 2025</span>
+                </div>
+                <div class="stat-tile">
+                  <span class="stat-value mono">#249</span>
+                  <span class="stat-label">Latest Listed (Boys U14)</span>
+                </div>
+              </div>
+
+              <div class="highlight-slot">
+                <div class="highlight-slot-head">
+                  <span class="badge badge-next">Highlight clip coming soon</span>
+                  <span class="mono muted small">15–30s rally / match</span>
+                </div>
+                <p class="muted small">
+                  Slot reserved for a short training or match highlight reel showcasing footwork,
+                  consistency, and competitive focus.
+                </p>
+                <!-- TODO: Replace this highlight slot with your YouTube/video embed when ready -->
+              </div>
+
+              <details class="history-details">
+                <summary class="mono">View recorded ranking history</summary>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Category</th>
+                        <th>Period</th>
+                        <th>Rank</th>
+                        <th>Prev. Listed</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Boys U12</td>
+                        <td>July 2023</td>
+                        <td class="mono">342</td>
+                        <td class="mono accent">89</td>
+                      </tr>
+                      <tr>
+                        <td>Boys U12</td>
+                        <td>August 2023</td>
+                        <td class="mono">361</td>
+                        <td class="mono accent">89</td>
+                      </tr>
+                      <tr>
+                        <td>Boys U12</td>
+                        <td>March 2024</td>
+                        <td class="mono">240</td>
+                        <td class="mono">201</td>
+                      </tr>
+                      <tr>
+                        <td>Boys U14</td>
+                        <td>September 2025</td>
+                        <td class="mono">249</td>
+                        <td class="mono">245</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS TIMELINE WITH FILTER -->
+      <section class="section" id="timeline">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow mono">03 / ACHIEVEMENTS</p>
+            <h2>Track record &amp; leadership</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter achievements">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+              All
+            </button>
+            <button class="filter-btn" type="button" data-filter="leadership" role="tab" aria-selected="false">
+              Leadership
+            </button>
+            <button class="filter-btn" type="button" data-filter="athletics" role="tab" aria-selected="false">
+              Athletics
+            </button>
+            <button class="filter-btn" type="button" data-filter="creative" role="tab" aria-selected="false">
+              Music &amp; Writing
+            </button>
+            <button class="filter-btn" type="button" data-filter="tech" role="tab" aria-selected="false">
+              Tech &amp; Finance
+            </button>
+          </div>
+
+          <ul class="timeline" id="achievement-list">
+            <li class="timeline-item" data-category="leadership">
+              <span class="timeline-meta mono">Current · 2026</span>
+              <div>
+                <h3>Koru Project — Anti-Loneliness &amp; Belonging Initiative</h3>
+                <p>
+                  Leading a student-focused initiative at my new school to help isolated peers build
+                  connections and feel included. Next step: track impact metrics and add a simple web tool.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-category="leadership">
+              <span class="timeline-meta mono">Planned · Term 3</span>
+              <div>
+                <h3>Student Ambassador &amp; AYIMUN Junior</h3>
+                <p>
+                  Preparing to serve as Student Ambassador welcoming new families and join AYIMUN Junior
+                  to sharpen public speaking, debate, and global collaboration.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-category="tech">
+              <span class="timeline-meta mono">Active · 2026</span>
+              <div>
+                <h3>Personal Investing Study &amp; Educational Account</h3>
+                <p>
+                  Documenting long-term personal investing lessons (not financial advice). Grew a personal
+                  learning account from 3 figures to 4 figures (+45% YTD self-reported in 2026) while
+                  building disciplined habits around risk and benchmarking.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-category="athletics">
+              <span class="timeline-meta mono">2023 – 2025</span>
+              <div>
+                <h3>National Junior Tennis Athlete — DKI Jakarta</h3>
+                <p>
+                  Competed across Boys U12 and U14 national rankings representing DKI Jakarta. Peak
+                  listed ranking: <strong>#89 nationally (Boys U12)</strong>.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-category="leadership">
+              <span class="timeline-meta mono">DSJ</span>
+              <div>
+                <h3>Class President &amp; Student Council Contributor</h3>
+                <p>
+                  Elected class president at Deutsche Schule Jakarta (DSJ). Supported Open House and
+                  helped organize major school-wide events including Schulfest, Halloween, Christmas, and
+                  Valentine's Day.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-category="creative">
+              <span class="timeline-meta mono">School Project</span>
+              <div>
+                <h3>Authored a Book Praised by Teachers</h3>
+                <p>
+                  Wrote a full-length school book project recognized by teachers for strong quality.
+                  Excerpt and PDF coming soon.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-category="creative">
+              <span class="timeline-meta mono">Ongoing</span>
+              <div>
+                <h3>Classical Piano (~RCM Grade 8 Level)</h3>
+                <p>
+                  Self-driven pianist able to pick up new repertoire quickly, including Beethoven's
+                  <em>Moonlight Sonata, 3rd Movement (Presto agitato)</em>.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PIANO CORNER -->
+      <section class="section section-alt" id="piano">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow mono">04 / PIANO</p>
+            <h2>Precision under pressure</h2>
+          </div>
+
+          <div class="piano-box">
+            <div class="piano-info">
+              <h3>Featured Repertoire</h3>
+              <p>
+                <strong>Ludwig van Beethoven — Piano Sonata No. 14, 3rd mvt (<em>Presto agitato</em>)</strong>
+              </p>
+              <p class="muted">
+                Estimated playing level around RCM Grade 8, with fast sight-adaptation to new pieces.
+                Recording a clean, uncut performance video next to embed right here.
+              </p>
+              <!-- TODO: Replace with your real YouTube/unlisted recording link -->
+              <span class="badge badge-next">Recording coming soon</span>
+            </div>
+            <div class="piano-keys" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NOW -->
+      <section class="section" id="now">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow mono">05 / NOW</p>
+            <h2>What I'm focused on this quarter</h2>
+            <p class="section-sub mono">Last updated: December 2026</p>
+          </div>
+
+          <div class="now-grid">
+            <div class="now-item">
+              <span class="now-num mono">01</span>
+              <h3>Software Engineering Foundations</h3>
+              <p>Going deep on Python, HTML/CSS/JS, Git, and deploying real projects—not just tutorials.</p>
+            </div>
+            <div class="now-item">
+              <span class="now-num mono">02</span>
+              <h3>Math &amp; Grades Upgrade</h3>
+              <p>Focused daily active practice in Math and Bio/Chem to turn strong interest into top marks.</p>
+            </div>
+            <div class="now-item">
+              <span class="now-num mono">03</span>
+              <h3>First Hackathon &amp; Koru Impact</h3>
+              <p>Shipping my first beginner hackathon demo and turning the Koru Project into measurable impact.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section section-alt" id="contact">
+        <div class="container contact-box">
+          <div>
+            <p class="eyebrow mono">06 / CONNECT</p>
+            <h2>Let's build something real.</h2>
+            <p class="lead">
+              Open to hackathon teammates, student builders, mentors, and web/SEO projects (with
+              guardian coordination for formal agreements).
+            </p>
+          </div>
+          <div class="contact-actions">
+            <button class="btn btn-primary" id="copy-email-footer" type="button" data-email="emilioriley0@gmail.com">
+              Copy Email Address
+            </button>
+            <a
+              class="btn btn-secondary"
+              href="https://github.com/limitied"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Profile ↗
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner mono">
+        <span>© <span id="year">2026</span> Emilio Birkin</span>
+        <span>Built with HTML · CSS · JS — zero frameworks</span>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
